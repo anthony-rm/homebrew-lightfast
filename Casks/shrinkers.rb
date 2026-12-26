@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "shrinkers" do
-  version "0.2.0"
-  sha256 "72e65171c37aab8e18439c1a163374166bc62b830e40eb334256b37c8dc25c1d"
+  version "0.3.0"
+  sha256 "0d35a25532d53f2f9523288f45fd787e4431cfc6c252f65a8d3cbf45b8c1a5d6"
 
   url "https://github.com/anthony-rm/shrinkers/releases/download/v#{version}/Shrinkers-#{version}.zip"
   name "Shrinkers"
