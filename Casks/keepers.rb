@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "keepers" do
-  version "0.7.0"
-  sha256 "094fd0be73a991c9a90f1b6be7855206c53ebfbfe6d18a9e10e0923e2703a798"
+  version "0.8.0"
+  sha256 "c7ba0834b088f15c0b02316936acd8c2f125b41ca8be6037cb39b75171d4bf74"
 
   url "https://github.com/anthony-rm/keepers/releases/download/v#{version}/Keepers-#{version}.zip"
   name "Keepers"
